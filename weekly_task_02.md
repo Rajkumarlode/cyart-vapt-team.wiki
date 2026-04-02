@@ -24,6 +24,10 @@ score using cvss in google sheets
 
 https://docs.google.com/spreadsheets/d/e/2PACX-1vRiI9QPBqByr77k3ixCWUDAkLeZZ7jYmH2TEv39alBZKm7rWsRviy31amM-Ikfg3d_CouE2XOsdqN-o/pubhtml?gid=0&single=true
 
+Writing a 100 word email to Developers
+
+https://docs.google.com/document/d/e/2PACX-1vReaVEbRyW5biQ6_kMidOq6N1BKI_chCLBlePDGAP-rmJI5PObFzod331yhDGyk1g/pub
+
 
 
 
