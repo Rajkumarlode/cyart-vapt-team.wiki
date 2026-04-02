@@ -19,8 +19,12 @@ Scanning the Target(metasploitable2 -192.168.0.136 usign nmap
 Scanning The Target(191.168.0.136) using Openvas:
 <img width="1920" height="558" alt="image" src="https://github.com/user-attachments/assets/6b7e5b3b-43cf-46dd-ae95-6b7fa7e7137e" />
 
+score using cvss in google sheets
+
 
 https://docs.google.com/spreadsheets/d/e/2PACX-1vRiI9QPBqByr77k3ixCWUDAkLeZZ7jYmH2TEv39alBZKm7rWsRviy31amM-Ikfg3d_CouE2XOsdqN-o/pubhtml?gid=0&single=true
+
+
 
 
 
