@@ -29,6 +29,11 @@ Writing a 100 word email to Developers
 https://docs.google.com/document/d/e/2PACX-1vReaVEbRyW5biQ6_kMidOq6N1BKI_chCLBlePDGAP-rmJI5PObFzod331yhDGyk1g/pub
 
 
+Reconnaissance:
+Tools: Maltego, Shodan, Google Docs.
+
+Performing OSINT, map assets, documenting the steps.
+
 
 
 
