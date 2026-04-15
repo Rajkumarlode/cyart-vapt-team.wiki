@@ -1,1 +1,1 @@
-Welcome to the cyart-vapt-team wiki!
+Welcome to the cyart-vapt-team wiki
